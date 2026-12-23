@@ -4260,7 +4260,7 @@ __metadata:
     eslint-plugin-testing-library: "npm:^7.16.2"
     eslint-plugin-unicorn: "npm:^76.0.0"
     happy-dom: "npm:^20.14.6"
-    hono: "npm:^4.13.16"
+    hono: "npm:^4.13.26"
     isbot: "npm:^5.2.2"
     lint-staged: "npm:^17.6.0"
     make-dir-cli: "npm:^4.0.0"
@@ -7447,10 +7447,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:^4.13.16":
-  version: 4.13.16
-  resolution: "hono@npm:4.13.16"
-  checksum: 10/c688213a1ce5ecf4687fb9e592f92546fb977f247e5cc57c83ec50a72b2d59c51381bc0787398e4741b7c0b30c7d53061dfc94ee623d873357cf79d7dbab0009
+"hono@npm:^4.13.26":
+  version: 4.13.26
+  resolution: "hono@npm:4.13.26"
+  checksum: 10/9c4e88dd334b948e1f89fd9dd3053768473a3f4c9e7b5f55f4fd88ca2cc3e2fa172ac766025d8f2106eab27e352dfdd89b8cd0ec42b39524a949bee8bad238dd
   languageName: node
   linkType: hard
 
