@@ -41,7 +41,7 @@ jobs:
           echo "auto-approve=$auto_approve" >>"$GITHUB_OUTPUT"
       - name: Configure 1Password credentials
         if: ${{ steps.metadata.outputs.auto-approve == 'true' }}
-        uses: 1password/load-secrets-action/configure@e544b780808654ba8ceba5fb2fe2897103d92ff4 # v5.0.0
+        uses: 1password/load-secrets-action/configure@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5.0.2
         with:
           service-account-token: ${{ secrets.ONEPASSWORD_GITHUB_ACTIONS_SERVICE_ACCOUNT_ACCESS_TOKEN }}
       - name: Load secrets
